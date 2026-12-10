@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal Kubus: Unsur-unsur</title>
+<meta name="claude:search" content="Latihan soal pilihan ganda bangun ruang Kubus untuk siswa kelas VIII SMP, subtopik sisi, rusuk, titik sudut, diagonal, bidang diagonal, dan jaring-jaring. Lima paket berisi 10 soal dengan penilaian otomatis, pembahasan, dan riwayat pengerjaan. Mirip kuis e-learning matematika.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--sf:#fff;--tx:#1b2433;--mu:#5d6b82;--bd:#dde2ec;--ac:#3b5bdb;--ac2:#e8edff;--ok:#1f9d55;--okb:#e3f6ea;--no:#d6336c;--nob:#fde8ef;--wn:#9a6700;--wnb:#fff4d6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11151f;--sf:#1a2030;--tx:#e8ecf5;--mu:#9aa6bd;--bd:#2b3449;--ac:#8fa8ff;--ac2:#232c4a;--ok:#4cd08a;--okb:#16301f;--no:#ff7aa8;--nob:#3a1a28;--wn:#f0c25a;--wnb:#3a3015;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11151f;--sf:#1a2030;--tx:#e8ecf5;--mu:#9aa6bd;--bd:#2b3449;--ac:#8fa8ff;--ac2:#232c4a;--ok:#4cd08a;--okb:#16301f;--no:#ff7aa8;--nob:#3a1a28;--wn:#f0c25a;--wnb:#3a3015;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:1.5rem;margin:.2rem 0}h2{font-size:1.1rem;margin:1.4rem 0 .1rem}
+.m{color:var(--mu);margin:.1rem 0 .6rem;font-size:.92rem}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.c{display:flex;flex-direction:column;gap:2px;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:12px;color:inherit;text-decoration:none}
+.c:hover{border-color:var(--ac)}.c strong{font-size:1.02rem}
+.b{display:inline-block;margin-top:6px;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--ac2);color:var(--ac);align-self:flex-start}
+.b.ok{background:var(--okb);color:var(--ok)}.b.w{background:var(--wnb);color:var(--wn)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--ac);background:var(--ac);color:#fff;border-radius:10px;padding:9px 16px;font-weight:600}
+.btn.s{background:transparent;color:var(--ac)}.btn:disabled{opacity:.4;cursor:default}
+.lnk{background:none;border:0;color:var(--ac);padding:4px 0;font-weight:600;text-decoration:none}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:12px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chip{width:36px;height:36px;border-radius:9px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font-weight:600}
+.chip.d{background:var(--ac2);border-color:var(--ac);color:var(--ac)}.chip.cu{background:var(--ac);color:#fff;border-color:var(--ac)}
+.pg{height:6px;background:var(--bd);border-radius:9px;overflow:hidden}.pg i{display:block;height:100%;background:var(--ac)}
+.q{font-size:1.06rem;margin:0 0 12px}
+.o{display:flex;gap:10px;width:100%;text-align:left;background:var(--sf);color:var(--tx);border:1.5px solid var(--bd);border-radius:11px;padding:11px 12px;margin:8px 0;align-items:flex-start}
+.o b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ac2);color:var(--ac);display:grid;place-items:center;font-size:.85rem}
+.o.sel{border-color:var(--ac);background:var(--ac2)}.o.sel b{background:var(--ac);color:#fff}
+.o.ok{border-color:var(--ok);background:var(--okb)}.o.no{border-color:var(--no);background:var(--nob)}
+.sv{font-size:.8rem;color:var(--ok)}
+.warn{background:var(--wnb);color:var(--wn);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:.92rem}
+.sc{text-align:center}.sc .n{font-size:3.2rem;font-weight:800;color:var(--ac);line-height:1.1}
+.ex{font-size:.92rem;background:var(--bg);border-radius:9px;padding:9px 11px;margin-top:8px}
+.tag{font-size:.8rem;font-weight:700}.tag.ok{color:var(--ok)}.tag.no{color:var(--no)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.hr{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;background:var(--sf);color:var(--tx);border:1px solid var(--bd);border-radius:11px;padding:10px 12px;margin:8px 0}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const SUB='unsur',NP=5,PK=[1,2,3,4,5];
+const FILES={"unsur": "kubus-unsur.html", "luas": "kubus-luas-permukaan.html", "volume": "kubus-volume.html", "kontekstual": "kubus-kontekstual.html"};
+const KEY='lsk:kubus:'+SUB+':',mem={};
+const st={get(k){try{const v=localStorage.getItem(KEY+k);return v?JSON.parse(v):null}catch(e){return mem[k]?JSON.parse(mem[k]):null}},
+set(k,v){const s=JSON.stringify(v);try{localStorage.setItem(KEY+k,s)}catch(e){mem[k]=s}},
+del(k){try{localStorage.removeItem(KEY+k)}catch(e){}delete mem[k]}};
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function seed(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+const F=n=>{n=Math.round(n*100)/100;let[i,d]=String(n).split('.');i=i.replace(/\B(?=(\d{3})+(?!\d))/g,'.');return d?i+','+d:i};
+const Q=(q,a,w,e,u='',p='')=>{a=Math.round(a*100)/100;const ws=[];w.forEach(x=>{x=Math.round(x*100)/100;if(x>0&&x!==a&&!ws.includes(x))ws.push(x)});
+for(let k=1;ws.length<3&&k<60;k++){const c=Math.round(a+k*Math.max(1,a*.1));if(c!==a&&!ws.includes(c))ws.push(c)}
+return{q,a:p+F(a)+u,w:ws.slice(0,3).map(x=>p+F(x)+u),e}};
+const SUBS=[['unsur','Unsur-unsur','Sisi, rusuk, titik sudut, dan diagonal kubus'],['luas','Luas Permukaan','Menghitung luas permukaan kubus'],['volume','Volume','Menghitung volume dan kapasitas kubus'],['kontekstual','Soal Kontekstual','Masalah sehari-hari yang melibatkan kubus']];
+const NM=Object.fromEntries(SUBS.map(x=>[x[0],x[1]]));
+const NAV='<p class=m>Topik lain: '+SUBS.filter(x=>x[0]!=SUB).map(x=>'<a class=lnk href="'+FILES[x[0]]+'">'+x[1]+'</a>').join(' · ')+'</p>';
+// Unsur-unsur: "soal|benar|salah1|salah2|salah3|pembahasan" (kubus ABCD.EFGH: ABCD alas, EFGH atas, E di atas A)
+const UN=[[
+"Banyak sisi (bidang sisi) kubus adalah…|6|4|8|12|Kubus dibatasi 6 persegi yang kongruen: alas, atas, depan, belakang, kiri, dan kanan.",
+"Banyak rusuk kubus adalah…|12|6|8|10|4 rusuk alas + 4 rusuk atas + 4 rusuk tegak = 12 rusuk.",
+"Banyak titik sudut kubus adalah…|8|6|12|4|Alas memiliki 4 titik sudut dan bidang atas 4 titik sudut, jadi 4 + 4 = 8.",
+"Bentuk setiap sisi kubus adalah…|persegi|persegi panjang|segitiga sama sisi|belah ketupat|Semua sisi kubus berupa persegi yang ukurannya sama.",
+"Pernyataan yang benar tentang rusuk-rusuk kubus adalah…|Semua rusuknya sama panjang|Rusuk tegak lebih panjang daripada rusuk alas|Rusuk atas lebih pendek daripada rusuk alas|Hanya rusuk alas yang sama panjang|Pada kubus, ke-12 rusuknya sama panjang.",
+"Pada kubus ABCD.EFGH, rusuk yang sejajar dengan rusuk AB adalah…|DC, EF, dan HG|BC, FG, dan AD|AE, BF, dan CG|AC, BD, dan EG|AB sejajar dengan DC (sama-sama di alas), EF dan HG (di bidang atas).",
+"Pada kubus ABCD.EFGH, bidang yang sejajar dengan bidang ABCD adalah…|EFGH|ABFE|BCGF|CDHG|Bidang alas ABCD sejajar dengan bidang atas EFGH.",
+"Banyak sisi kubus yang bertemu pada satu titik sudut adalah…|3|2|4|6|Di setiap titik sudut kubus bertemu tiga sisi, misalnya di A bertemu ABCD, ABFE, dan ADHE.",
+"Banyak rusuk kubus yang bertemu pada satu titik sudut adalah…|3|2|4|6|Di titik A, rusuk yang bertemu adalah AB, AD, dan AE, yaitu 3 rusuk.",
+"Jaring-jaring kubus terdiri atas…|6 persegi kongruen|4 persegi dan 2 persegi panjang|6 persegi panjang|8 persegi kongruen|Kubus memiliki 6 sisi berbentuk persegi, sehingga jaring-jaringnya terdiri atas 6 persegi kongruen."
+],[
+"Pada kubus ABCD.EFGH, sisi yang berhadapan dengan sisi ABFE adalah…|DCGH|ABCD|BCGF|EFGH|ABFE adalah sisi depan, sehingga yang berhadapan adalah sisi belakang yaitu DCGH.",
+"Rusuk yang sejajar dan sama panjang dengan rusuk AE adalah…|BF, CG, dan DH|AB, BC, dan CD|EF, FG, dan GH|AC, BD, dan EG|AE adalah rusuk tegak, sehingga sejajar dengan rusuk tegak lainnya: BF, CG, dan DH.",
+"Rusuk yang berpotongan tegak lurus dengan rusuk AB di titik A adalah…|AD dan AE|BC dan BF|CD dan CG|EF dan FG|Di titik A, rusuk AB tegak lurus dengan AD dan AE. BC dan BF berpotongan dengan AB di titik B.",
+"Banyak pasang sisi kubus yang saling sejajar adalah…|3 pasang|6 pasang|4 pasang|12 pasang|6 sisi kubus membentuk 3 pasang sisi yang berhadapan dan sejajar: atas-bawah, depan-belakang, kiri-kanan.",
+"Diagonal bidang pada sisi ABCD adalah…|AC dan BD|AB dan CD|AG dan BH|AE dan CG|Diagonal bidang menghubungkan dua titik sudut yang berhadapan pada satu sisi. Pada ABCD: AC dan BD.",
+"Banyak diagonal bidang pada kubus adalah…|12|6|8|4|Setiap sisi memiliki 2 diagonal bidang, jadi 6 × 2 = 12.",
+"Banyak diagonal ruang pada kubus adalah…|4|6|8|12|Diagonal ruang menghubungkan titik sudut yang berhadapan melalui bagian dalam kubus: AG, BH, CE, dan DF, yaitu 4.",
+"Diagonal ruang kubus ABCD.EFGH adalah…|AG, BH, CE, dan DF|AC, BD, EG, dan FH|AF, BE, CH, dan DG|AB, CD, EF, dan GH|Titik A berhadapan dengan G, B dengan H, C dengan E, dan D dengan F.",
+"Banyak bidang diagonal pada kubus adalah…|6|4|8|12|Bidang diagonal dibentuk oleh dua rusuk yang sejajar dan berhadapan (misalnya ACGE). Pada kubus ada 6 bidang diagonal.",
+"Bidang diagonal kubus berbentuk…|persegi panjang|persegi|jajargenjang|segitiga siku-siku|Bidang diagonal ACGE memiliki sisi AC (diagonal bidang) dan AE (rusuk) yang tidak sama panjang, sehingga berbentuk persegi panjang."
+],[
+"Sebuah kubus memiliki panjang rusuk 6 cm. Jumlah panjang seluruh rusuknya adalah…|72 cm|36 cm|48 cm|216 cm|Kubus memiliki 12 rusuk: 12 × 6 = 72 cm.",
+"Jumlah panjang seluruh rusuk sebuah kubus adalah 96 cm. Panjang rusuk kubus tersebut adalah…|8 cm|12 cm|16 cm|6 cm|12s = 96, sehingga s = 96 ÷ 12 = 8 cm.",
+"Panjang diagonal bidang kubus dengan rusuk 5 cm adalah…|5√2 cm|5√3 cm|10 cm|25 cm|Diagonal bidang = s√2 = 5√2 cm.",
+"Panjang diagonal ruang kubus dengan rusuk 7 cm adalah…|7√3 cm|7√2 cm|14 cm|21 cm|Diagonal ruang = s√3 = 7√3 cm.",
+"Panjang diagonal bidang sebuah kubus adalah 9√2 cm. Panjang rusuk kubus tersebut adalah…|9 cm|18 cm|9√2 cm|4,5 cm|Diagonal bidang = s√2, sehingga s√2 = 9√2 dan s = 9 cm.",
+"Panjang diagonal ruang sebuah kubus adalah 10√3 cm. Panjang rusuk kubus tersebut adalah…|10 cm|30 cm|10√3 cm|5 cm|Diagonal ruang = s√3, sehingga s√3 = 10√3 dan s = 10 cm.",
+"Luas bidang diagonal kubus dengan rusuk 4 cm adalah…|16√2 cm²|16 cm²|32 cm²|16√3 cm²|Bidang diagonal berbentuk persegi panjang dengan panjang s√2 dan lebar s. Luas = 4√2 × 4 = 16√2 cm².",
+"Keliling bidang diagonal kubus dengan rusuk 3 cm adalah…|6 + 6√2 cm|12 cm|6 + 3√2 cm|12√2 cm|Panjang = 3√2 cm dan lebar = 3 cm. Keliling = 2(3√2 + 3) = 6√2 + 6 cm.",
+"Pada kubus ABCD.EFGH dengan rusuk 8 cm, segitiga ACF berbentuk…|segitiga sama sisi dengan sisi 8√2 cm|segitiga siku-siku sama kaki|segitiga sama kaki dengan sisi 8 cm|segitiga sembarang|AC, CF, dan AF adalah diagonal bidang kubus, masing-masing 8√2 cm, sehingga segitiganya sama sisi.",
+"Jarak titik A ke titik G pada kubus ABCD.EFGH dengan rusuk 12 cm adalah…|12√3 cm|12√2 cm|24 cm|12 cm|AG adalah diagonal ruang, panjangnya s√3 = 12√3 cm."
+],
+[
+"Pada kubus ABCD.EFGH, rusuk yang bersilangan dengan rusuk AB adalah…|CG, DH, EH, dan FG|AD, AE, BC, dan BF|CD, EF, dan GH|AC, BD, EG, dan FH|Rusuk yang bersilangan tidak sejajar dan tidak berpotongan. AB sejajar dengan CD, EF, GH dan berpotongan dengan AD, AE, BC, BF. Sisanya, yaitu CG, DH, EH, dan FG, bersilangan dengan AB.",
+"Banyak rusuk kubus yang bersilangan dengan satu rusuk tertentu adalah…|4|3|6|8|Dari 12 rusuk: 1 rusuk itu sendiri, 3 sejajar, dan 4 berpotongan. Sisanya 12 − 1 − 3 − 4 = 4 rusuk bersilangan.",
+"Pada kubus ABCD.EFGH, diagonal bidang yang sejajar dengan AC adalah…|EG|BD|FH|AG|AC dan EG sama-sama diagonal bidang pada sisi alas dan atas yang sejajar, dengan arah yang sama. BD dan FH arahnya berbeda, sedangkan AG adalah diagonal ruang.",
+"Jumlah banyak sisi, rusuk, dan titik sudut sebuah kubus adalah…|26|20|24|28|6 + 12 + 8 = 26.",
+"Bidang diagonal yang memuat rusuk AE dan CG adalah…|ACGE|BDHF|ABGH|CDEF|Bidang yang memuat AE dan CG harus memuat titik A, E, C, dan G, yaitu bidang ACGE.",
+"Diagonal-diagonal ruang kubus saling berpotongan di…|titik pusat kubus|salah satu titik sudut|titik tengah rusuk alas|tidak ada, semuanya bersilangan|Keempat diagonal ruang AG, BH, CE, dan DF berpotongan di satu titik, yaitu pusat kubus, dan saling membagi dua sama panjang.",
+"Banyak jaring-jaring berbeda yang dapat dibuat dari sebuah kubus adalah…|11|6|8|12|Terdapat 11 bentuk jaring-jaring kubus yang berbeda.",
+"Pada kubus ABCD.EFGH, titik sudut yang berhadapan dengan titik C pada diagonal ruang adalah…|E|G|A|H|Diagonal ruang kubus adalah AG, BH, CE, dan DF. Jadi C berhadapan dengan E.",
+"Rusuk-rusuk kubus yang bertemu di satu titik sudut membentuk sudut sebesar…|90°|60°|45°|120°|Setiap sisi kubus berbentuk persegi, sehingga rusuk-rusuk yang bertemu di satu titik sudut saling tegak lurus (90°).",
+"Pada kubus ABCD.EFGH, bidang yang sejajar dengan bidang BDG adalah…|AFH|ACH|ACF|BDE|AF sejajar DG dan AH sejajar BG. Dua garis berpotongan di bidang AFH masing-masing sejajar dengan dua garis berpotongan di bidang BDG, sehingga bidang AFH sejajar bidang BDG."
+],[
+"Jumlah panjang seluruh rusuk sebuah kubus adalah 60 cm. Panjang satu rusuknya adalah…|5 cm|6 cm|10 cm|15 cm|12s = 60, sehingga s = 5 cm.",
+"Perbandingan panjang diagonal bidang dan diagonal ruang sebuah kubus adalah…|√2 : √3|1 : √2|√3 : √2|2 : 3|Diagonal bidang = s√2 dan diagonal ruang = s√3, sehingga perbandingannya √2 : √3.",
+"Panjang diagonal bidang sebuah kubus adalah 12 cm. Panjang rusuk kubus tersebut adalah…|6√2 cm|12√2 cm|6 cm|6√3 cm|s√2 = 12, sehingga s = 12/√2 = 6√2 cm.",
+"Jumlah panjang seluruh diagonal bidang sebuah kubus berusuk 2 cm adalah…|24√2 cm|12√2 cm|24 cm|12√3 cm|Ada 12 diagonal bidang, masing-masing 2√2 cm. Jumlahnya 12 × 2√2 = 24√2 cm.",
+"Jumlah panjang seluruh diagonal ruang sebuah kubus berusuk 5 cm adalah…|20√3 cm|20√2 cm|12√3 cm|60 cm|Ada 4 diagonal ruang, masing-masing 5√3 cm. Jumlahnya 4 × 5√3 = 20√3 cm.",
+"Titik P adalah titik tengah rusuk AB pada kubus ABCD.EFGH dengan rusuk 8 cm. Panjang PE adalah…|4√5 cm|8√2 cm|4√2 cm|12 cm|Segitiga PAE siku-siku di A dengan PA = 4 cm dan AE = 8 cm. PE = √(16 + 64) = √80 = 4√5 cm.",
+"Pada kubus ABCD.EFGH dengan rusuk 4 cm, luas segitiga ACF adalah…|8√3 cm²|16√3 cm²|8√2 cm²|32 cm²|Segitiga ACF sama sisi dengan sisi 4√2 cm. Luas = (√3/4) × (4√2)² = (√3/4) × 32 = 8√3 cm².",
+"Banyak rusuk kubus yang bersilangan dengan diagonal ruang AG adalah…|6|3|4|12|AG hanya berpotongan dengan 6 rusuk yang berujung di A atau G (AB, AD, AE, CG, FG, HG). Enam rusuk lainnya, yaitu BC, CD, DH, EH, EF, dan BF, bersilangan dengan AG.",
+"Jika sebuah kubus dibelah menurut salah satu bidang diagonalnya, dua bangun yang terbentuk berbentuk…|prisma segitiga|limas segitiga|limas segiempat|balok|Bidang diagonal membelah kubus menjadi dua prisma segitiga siku-siku yang kongruen.",
+"Jika rusuk sebuah kubus diperbesar 3 kali semula, banyak rusuk dan titik sudutnya…|tidak berubah|menjadi 3 kali semula|menjadi 9 kali semula|menjadi 27 kali semula|Pembesaran hanya mengubah ukuran. Banyak unsur kubus tetap: 12 rusuk, 8 titik sudut, dan 6 sisi."
+]];
+function build(sub,pk){
+const rnd=rng(seed('kubus'+sub+pk)),R=(a,b)=>a+Math.floor(rnd()*(b-a+1)),[lo,hi]=[[3,9],[8,15],[12,25],[5,12],[15,30]][pk-1],S=()=>R(lo,hi);
+const L=sub=='unsur'?UN[pk-1].map(x=>{const p=x.split('|');return{q:p[0],a:p[1],w:p.slice(2,5),e:p[5]}}):(pk>3?GEN2:GEN)[sub].map(g=>g({R,S,pk}));
+return L.map(x=>{const o=[x.a,...x.w];for(let i=3;i>0;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return{q:x.q,o,a:o.indexOf(x.a),e:x.e}})}
+const $=id=>document.getElementById('app'),show=h=>{$().innerHTML=h;try{scrollTo(0,0)}catch(e){}};
+let cur=null;
+const when=t=>new Date(t).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function route(){const h=location.hash.slice(1),m=h.match(/^(unsur|luas|volume|kontekstual)-([1-9])$/);if(h=='riwayat')return showHist();if(m&&m[1]==SUB&&+m[2]<=NP)return openQ(m[1],+m[2]);showHome()}
+function showHome(){cur=null;const H=st.get('h')||[];
+let h=`<div class=bar><div><h1>Kubus · ${NM[SUB]}</h1><p class=m>Bangun Ruang Sisi Datar · Kelas VIII</p></div><a class=lnk href="#riwayat">Riwayat (${H.length})</a></div><p class=m>Pilih paket. Jawabanmu tersimpan otomatis, jadi kamu bisa melanjutkan kapan saja.</p>`;
+h+=NAV;SUBS.filter(x=>x[0]==SUB).forEach(([id,nm,ds])=>{h+=`<h2>${nm}</h2><p class=m>${ds}</p><div class=g>`;
+PK.forEach(p=>{const d=st.get('d:'+id+p),b=H.filter(x=>x.s==id&&x.p==p).reduce((m,x)=>Math.max(m,x.sc),-1),
+tag=d?`<span class="b w">Lanjutkan · ${d.a.filter(x=>x!==null).length}/10</span>`:b>=0?`<span class="b ok">Skor terbaik ${b}</span>`:`<span class=b>Belum dikerjakan</span>`;
+h+=`<a class=c href="#${id}-${p}"><strong>Paket ${p}</strong><span class=m style="margin:0">10 soal</span>${tag}</a>`});h+='</div>'});
+show(h)}
+function openQ(s,p){const d=st.get('d:'+s+p);cur={s,p,qs:build(s,p),a:d&&d.a&&d.a.length==10?d.a:Array(10).fill(null),i:d?Math.min(d.i||0,9):0,warn:0};drawQ()}
+function save(){st.set('d:'+cur.s+cur.p,{a:cur.a,i:cur.i})}
+function pick(j){cur.a[cur.i]=j;cur.warn=0;save();drawQ()}
+function go(i){cur.i=i;cur.warn=0;save();drawQ()}
+function drawQ(){const{s,p,qs,a,i}=cur,q=qs[i],n=a.filter(x=>x!==null).length;
+let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a><span class=sv>Tersimpan otomatis ✓</span></div><h1>${NM[s]} · Paket ${p}</h1>
+<div class=m>Terjawab ${n} dari 10</div><div class=pg><i style="width:${n*10}%"></i></div>
+<div class=chips>${qs.map((_,k)=>`<button class="chip ${k==i?'cu':a[k]!==null?'d':''}" onclick="go(${k})">${k+1}</button>`).join('')}</div>
+<div class=card><div class=m>Soal ${i+1} dari 10</div><p class=q>${q.q}</p>${q.o.map((t,j)=>`<button class="o ${a[i]===j?'sel':''}" onclick="pick(${j})"><b>${'ABCD'[j]}</b><span>${t}</span></button>`).join('')}</div>`;
+if(cur.warn)h+=`<div class=warn>Masih ada ${10-n} soal yang belum dijawab. Tekan “Selesai & Nilai” sekali lagi jika tetap ingin menilai.</div>`;
+h+=`<div class=bar><button class="btn s" onclick="go(${i-1})" ${i?'':'disabled'}>← Sebelumnya</button>${i<9?`<button class=btn onclick="go(${i+1})">Berikutnya →</button>`:`<button class=btn onclick="fin()">Selesai & Nilai</button>`}</div>
+${i<9?`<div class=row><button class="btn s" onclick="fin()">Selesai & Nilai</button></div>`:''}`;show(h)}
+function fin(){const n=cur.a.filter(x=>x===null).length;if(n&&!cur.warn){cur.warn=1;drawQ();return}
+const c=cur.a.filter((x,i)=>x===cur.qs[i].a).length,H=st.get('h')||[],en={s:cur.s,p:cur.p,t:Date.now(),sc:c*10,a:cur.a};
+H.unshift(en);st.set('h',H.slice(0,60));st.del('d:'+cur.s+cur.p);showRes(en,0)}
+function showRes(en,fromH){const qs=build(en.s,en.p),c=en.sc/10,msg=en.sc>=80?'Hebat! Pemahamanmu sudah sangat baik.':en.sc>=60?'Bagus! Pelajari lagi pembahasan soal yang salah.':'Ayo coba lagi setelah membaca pembahasan di bawah.';
+let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a></div><div class="card sc"><div class=m>${NM[en.s]} · Paket ${en.p}</div><div class=n>${en.sc}</div><div>${c} dari 10 soal benar</div><p class=m>${msg}</p>
+<div class=row><button class=btn onclick="redo('${en.s}',${en.p})">Ulangi paket</button><a class="btn s" style="text-decoration:none" href="${fromH?'#riwayat':'#'}">${fromH?'Ke riwayat':'Pilih paket lain'}</a></div></div><h2>Pembahasan</h2>`;
+qs.forEach((q,i)=>{const u=en.a[i],ok=u===q.a;h+=`<div class=card><span class="tag ${ok?'ok':'no'}">${ok?'✓ Benar':u===null?'✗ Tidak dijawab':'✗ Salah'}</span> · Soal ${i+1}<p class=q>${q.q}</p>
+${q.o.map((t,j)=>`<div class="o ${j==q.a?'ok':j===u?'no':''}"><b>${'ABCD'[j]}</b><span>${t}${j==q.a?' (jawaban benar)':j===u?' (jawabanmu)':''}</span></div>`).join('')}
+<div class=ex><b>Pembahasan:</b> ${q.e}</div></div>`});show(h)}
+function redo(s,p){st.del('d:'+s+p);if(location.hash=='#'+s+'-'+p)openQ(s,p);else location.hash=s+'-'+p}
+let hw=0;
+function revH(i){const H=st.get('h')||[];if(H[i])showRes(H[i],1)}
+function clrH(){if(!hw){hw=1;showHist();return}st.del('h');hw=0;showHist()}
+function showHist(){const H=st.get('h')||[];let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a></div><h1>Riwayat Pengerjaan</h1><p class=m>Ketuk salah satu untuk melihat kembali pembahasannya.</p>`;
+h+=H.length?H.map((x,i)=>`<button class=hr onclick="revH(${i})"><span><b>${NM[x.s]} · Paket ${x.p}</b><br><span class=m>${when(x.t)}</span></span><b style="font-size:1.3rem;color:var(--ac)">${x.sc}</b></button>`).join('')+(hw?`<div class=warn>Semua riwayat akan dihapus. Tekan sekali lagi untuk melanjutkan.</div>`:'')+`<div class=row><button class="btn s" onclick="clrH()">Hapus semua riwayat</button></div>`:`<div class=card>Belum ada riwayat. Kerjakan satu paket dulu, ya.</div>`;show(h)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
